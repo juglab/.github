@@ -1,6 +1,6 @@
 # JugLab
 
-We are the [Jug Group](https://humantechnopole.it/en/research-groups/jug-group/) at [Human Technopole](https://humantechnopole.it/en/) in Milan, Italy. We develop machine learning methods and open-source tools for analysing microscopy images, from light microscopy to cryo-electron tomography. Below is a selection of our public repositories, grouped by scientific topic.
+We are the [Jug Group](https://humantechnopole.it/en/research-groups/jug-group/) at [Human Technopole](https://humantechnopole.it/en/) (Milan, Italy), formerly at CSBD MPI-CBG (Dresden, Germany). We develop machine learning methods and open-source tools for analysing microscopy images, from light microscopy to cryo-electron tomography. Below is a selection of our public repositories, grouped by scientific topic.
 
 We also develop [CAREamics](https://github.com/CAREamics), a PyTorch library for image restoration that has its own GitHub organization.
 
