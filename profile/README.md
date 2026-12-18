@@ -93,4 +93,18 @@ Separating structures that were imaged together in fluorescence microscopy.
   </tr>
 </table>
 
+## Courses
+
+Teaching material for life scientists who want to apply deep learning to their own images.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/dl4mia">DL4MIA</a></h3>
+      <p>Deep Learning for Microscopy Image Analysis: a practical course held at Human Technopole, with exercises on restoration, segmentation and more.</p>
+      <p>🎓 <a href="https://github.com/dl4mia/DL4MIA_2024">2024 course material</a></p>
+    </td>
+  </tr>
+</table>
+
 [Browse all public repositories](https://github.com/orgs/juglab/repositories?type=public)
