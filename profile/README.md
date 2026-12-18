@@ -16,25 +16,81 @@ We also develop [CAREamics](https://github.com/CAREamics), a PyTorch library for
 
 Recovering signal from noisy microscopy data, mostly without clean training images.
 
-| Repository | What it does | Publication | Stars |
-| --- | --- | --- | --- |
-| [n2v](https://github.com/juglab/n2v) | Noise2Void: self-supervised denoising from single noisy images. Support is being phased out in favour of [CAREamics](https://careamics.github.io/). | [CVPR 2019](https://arxiv.org/abs/1811.10980) | ![Stars](https://img.shields.io/github/stars/juglab/n2v?style=flat&label=) |
-| [pn2v](https://github.com/juglab/pn2v) | Probabilistic Noise2Void: adds a noise model and predicts a distribution for every pixel. | [Frontiers in Computer Science 2020](https://www.frontiersin.org/articles/10.3389/fcomp.2020.00005/full) | ![Stars](https://img.shields.io/github/stars/juglab/pn2v?style=flat&label=) |
-| [DenoiSeg](https://github.com/juglab/DenoiSeg) | Joint training of denoising and segmentation. | [arXiv 2020](https://arxiv.org/abs/2005.02987) | ![Stars](https://img.shields.io/github/stars/juglab/DenoiSeg?style=flat&label=) |
-| [PPN2V](https://github.com/juglab/PPN2V) | Probabilistic Noise2Void without the need for calibration data. | [ISBI 2020](https://arxiv.org/abs/1911.12291) | ![Stars](https://img.shields.io/github/stars/juglab/PPN2V?style=flat&label=) |
-| [DivNoising](https://github.com/juglab/DivNoising) | Generates diverse denoised versions of a noisy image with variational autoencoders. | [ICLR 2021](https://openreview.net/forum?id=agHLCOBM5jP) | ![Stars](https://img.shields.io/github/stars/juglab/DivNoising?style=flat&label=) |
-| [cryoCARE_pip](https://github.com/juglab/cryoCARE_pip) | Memory-efficient denoising of cryo-electron tomograms. | [ISBI 2019](https://arxiv.org/abs/1810.05420) | ![Stars](https://img.shields.io/github/stars/juglab/cryoCARE_pip?style=flat&label=) |
-| [HDN](https://github.com/juglab/HDN) | Hierarchical DivNoising: removes both pixel noise and structured artefacts. | [ICLR 2022](https://openreview.net/forum?id=DfMqlB0PXjM) | ![Stars](https://img.shields.io/github/stars/juglab/HDN?style=flat&label=) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/juglab/n2v">n2v</a></h3>
+      <p>Noise2Void: self-supervised denoising from single noisy images. Support is being phased out in favour of <a href="https://careamics.github.io/">CAREamics</a>.</p>
+      <p>📄 <a href="https://arxiv.org/abs/1811.10980">CVPR 2019</a> &nbsp; <a href="https://github.com/juglab/n2v/stargazers"><img src="https://img.shields.io/github/stars/juglab/n2v?style=flat&amp;label=%E2%98%85" alt="GitHub stars"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/juglab/pn2v">pn2v</a></h3>
+      <p>Probabilistic Noise2Void: adds a noise model and predicts a distribution for every pixel.</p>
+      <p>📄 <a href="https://www.frontiersin.org/articles/10.3389/fcomp.2020.00005/full">Frontiers in Computer Science 2020</a> &nbsp; <a href="https://github.com/juglab/pn2v/stargazers"><img src="https://img.shields.io/github/stars/juglab/pn2v?style=flat&amp;label=%E2%98%85" alt="GitHub stars"></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/juglab/DenoiSeg">DenoiSeg</a></h3>
+      <p>Joint training of denoising and segmentation.</p>
+      <p>📄 <a href="https://arxiv.org/abs/2005.02987">arXiv 2020</a> &nbsp; <a href="https://github.com/juglab/DenoiSeg/stargazers"><img src="https://img.shields.io/github/stars/juglab/DenoiSeg?style=flat&amp;label=%E2%98%85" alt="GitHub stars"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/juglab/PPN2V">PPN2V</a></h3>
+      <p>Probabilistic Noise2Void without the need for calibration data.</p>
+      <p>📄 <a href="https://arxiv.org/abs/1911.12291">ISBI 2020</a> &nbsp; <a href="https://github.com/juglab/PPN2V/stargazers"><img src="https://img.shields.io/github/stars/juglab/PPN2V?style=flat&amp;label=%E2%98%85" alt="GitHub stars"></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/juglab/DivNoising">DivNoising</a></h3>
+      <p>Generates diverse denoised versions of a noisy image with variational autoencoders.</p>
+      <p>📄 <a href="https://openreview.net/forum?id=agHLCOBM5jP">ICLR 2021</a> &nbsp; <a href="https://github.com/juglab/DivNoising/stargazers"><img src="https://img.shields.io/github/stars/juglab/DivNoising?style=flat&amp;label=%E2%98%85" alt="GitHub stars"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/juglab/cryoCARE_pip">cryoCARE_pip</a></h3>
+      <p>Memory-efficient denoising of cryo-electron tomograms.</p>
+      <p>📄 <a href="https://arxiv.org/abs/1810.05420">ISBI 2019</a> &nbsp; <a href="https://github.com/juglab/cryoCARE_pip/stargazers"><img src="https://img.shields.io/github/stars/juglab/cryoCARE_pip?style=flat&amp;label=%E2%98%85" alt="GitHub stars"></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/juglab/HDN">HDN</a></h3>
+      <p>Hierarchical DivNoising: removes both pixel noise and structured artefacts.</p>
+      <p>📄 <a href="https://openreview.net/forum?id=DfMqlB0PXjM">ICLR 2022</a> &nbsp; <a href="https://github.com/juglab/HDN/stargazers"><img src="https://img.shields.io/github/stars/juglab/HDN?style=flat&amp;label=%E2%98%85" alt="GitHub stars"></a></p>
+    </td>
+  </tr>
+</table>
 
 ## Image splitting
 
 Separating structures that were imaged together in fluorescence microscopy.
 
-| Repository | What it does | Publication | Stars |
-| --- | --- | --- | --- |
-| [uSplit](https://github.com/juglab/uSplit) | μSplit: separates two structures imaged in a single fluorescence channel. | [ICCV 2023](https://arxiv.org/abs/2211.12872) | ![Stars](https://img.shields.io/github/stars/juglab/uSplit?style=flat&label=) |
-| [denoiSplit](https://github.com/juglab/denoiSplit) | Joint image splitting and unsupervised denoising. | [ECCV 2024](https://arxiv.org/abs/2403.11854) | ![Stars](https://img.shields.io/github/stars/juglab/denoiSplit?style=flat&label=) |
-| [scSplit](https://github.com/juglab/scSplit) | Image splitting that accounts for how strongly the structures are mixed. | [NeurIPS 2025](https://arxiv.org/abs/2503.22983) | ![Stars](https://img.shields.io/github/stars/juglab/scSplit?style=flat&label=) |
-| [lambdaSplit](https://github.com/juglab/lambdaSplit) | λSplit: self-supervised spectral unmixing for fluorescence microscopy. Code not yet released. | [ECCV 2026](https://arxiv.org/abs/2603.23647) | ![Stars](https://img.shields.io/github/stars/juglab/lambdaSplit?style=flat&label=) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/juglab/uSplit">uSplit</a></h3>
+      <p>μSplit: separates two structures imaged in a single fluorescence channel.</p>
+      <p>📄 <a href="https://arxiv.org/abs/2211.12872">ICCV 2023</a> &nbsp; <a href="https://github.com/juglab/uSplit/stargazers"><img src="https://img.shields.io/github/stars/juglab/uSplit?style=flat&amp;label=%E2%98%85" alt="GitHub stars"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/juglab/denoiSplit">denoiSplit</a></h3>
+      <p>Joint image splitting and unsupervised denoising.</p>
+      <p>📄 <a href="https://arxiv.org/abs/2403.11854">ECCV 2024</a> &nbsp; <a href="https://github.com/juglab/denoiSplit/stargazers"><img src="https://img.shields.io/github/stars/juglab/denoiSplit?style=flat&amp;label=%E2%98%85" alt="GitHub stars"></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/juglab/scSplit">scSplit</a></h3>
+      <p>Image splitting that accounts for how strongly the structures are mixed.</p>
+      <p>📄 <a href="https://arxiv.org/abs/2503.22983">NeurIPS 2025</a> &nbsp; <a href="https://github.com/juglab/scSplit/stargazers"><img src="https://img.shields.io/github/stars/juglab/scSplit?style=flat&amp;label=%E2%98%85" alt="GitHub stars"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/juglab/lambdaSplit">lambdaSplit</a></h3>
+      <p>λSplit: self-supervised spectral unmixing for fluorescence microscopy. Code not yet released.</p>
+      <p>📄 <a href="https://arxiv.org/abs/2603.23647">ECCV 2026</a> &nbsp; <a href="https://github.com/juglab/lambdaSplit/stargazers"><img src="https://img.shields.io/github/stars/juglab/lambdaSplit?style=flat&amp;label=%E2%98%85" alt="GitHub stars"></a></p>
+    </td>
+  </tr>
+</table>
 
 [Browse all public repositories](https://github.com/orgs/juglab/repositories?type=public)
